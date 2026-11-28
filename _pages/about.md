@@ -16,4 +16,4 @@ My primary research interest is in financial economics, particularly financial i
 
 Email: [qifeng3005@gmail.com](mailto:qifeng3005@gmail.com)
 
-This is my [CV](/files/CV_Qi_Feng.pdf).
+This is my [CV](/files/CV_qifeng.pdf).
