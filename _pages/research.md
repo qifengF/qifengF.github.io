@@ -7,9 +7,9 @@ author_profile: true
 
 ## Working Papers
 
-1. **"Power with Limits: Executive Constraints and Economic Stability"**[paper](/files/qifeng_power.pdf)
+1. **"Power with Limits: Executive Constraints and Economic Stability"**[paper](/files/draft_executive.pdf)
 
-   *Brief abstract: Stronger executive constraints is associated with lower long-term economic volatility and greater economic resilience under global crises.*
+   *Brief abstract: This paper examines the role of executive constraints in shaping macroeconomic stability using a cross-country panel. The results show that stronger executive constraints are associated with lower economic volatility and greater economic resilience during global crises.*
 
 ## Selected Research Experience
 
