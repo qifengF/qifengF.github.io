@@ -7,11 +7,11 @@ author_profile: true
 
 ## Working Papers
 
-1. **“ESG Rating Coverage, Investment Decisions, and Firm Productivity”**[paper](/files/draft_esg.pdf)
+1. **“ESG Rating Coverage, Investment Decisions, and Firm Productivity”**[draft](/files/draft_esg.pdf)
 
    *Brief Abstract: Exploiting the staggered expansion of ESG rating coverage in China, this paper documents higher firm productivity, reduced overinvestment, and increased R\&D expenditure following rating coverage. Firms with higher prior R\&D intensity exhibit stronger productivity responses, although their R\&D expenditure responses do not differ significantly.*
 
-2. **"Power with Limits: Executive Constraints and Economic Stability"**[paper](/files/draft_executive.pdf)
+2. **"Power with Limits: Executive Constraints and Economic Stability"**[draft](/files/draft_executive.pdf)
    
    *Brief Abstract: This paper examines the role of executive constraints in shaping macroeconomic stability using a cross-country panel. The results show that stronger executive constraints are associated with lower economic volatility and greater economic resilience during global crises.*
 
