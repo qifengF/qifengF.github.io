@@ -9,7 +9,7 @@ author_profile: true
 
 1.**“ESG Rating Coverage, Investment Decisions, and Firm Productivity”**[paper](/files/draft_esg.pdf)
 
-  *Brief Abstract: Exploiting the staggered expansion of ESG rating coverage in China, this paper documents higher firm productivity, reduced overinvestment, and increased R\&D expenditure following rating coverage. Firms with higher prior R\&D intensity exhibit stronger productivity responses, although their R\&D expenditure responses do not differ significantly.*
+   *Brief Abstract: Exploiting the staggered expansion of ESG rating coverage in China, this paper documents higher firm productivity, reduced overinvestment, and increased R\&D expenditure following rating coverage. Firms with higher prior R\&D intensity exhibit stronger productivity responses, although their R\&D expenditure responses do not differ significantly.*
 
 2. **"Power with Limits: Executive Constraints and Economic Stability"**[paper](/files/draft_executive.pdf)
    
